@@ -1,5 +1,13 @@
 # AI Evolution
 
+# AI-Evolution-Learning-Platform
+
+🌍 **Live Demo:** https://ai-evolution-ulkq.onrender.com
+
+💻 **GitHub Repository:** https://github.com/MOHANAPRIYA0501/-AI-Evolution-Learning-platform
+
+---
+
 AI Evolution is an interactive educational platform that introduces ten stages in the evolution of AI through three modes: **Play**, **Learn** and **Code**. The application uses Java 21, Spring Boot 3.5 and plain HTML, CSS and JavaScript. The Spring Boot server serves the frontend directly; no separate frontend build is required.
 
 ## Learning journey — all 10 levels implemented
