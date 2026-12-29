@@ -131,7 +131,7 @@ Returns base64 audio and a MIME type. The API key is never returned to the brows
 - Level 1 starts unlocked. Add a custom keyword-response rule and send a message that matches it.
 - Level 2 unlocks after Level 1. Train the KNN example set, make a prediction and inspect the nearest neighbours.
 - Levels 3–10 unlock one at a time after the previous level is completed.
-- Each level awards 100 XP once. Completion and XP are currently stored in page memory and reset when the page is refreshed; there are no accounts or server-side progress records.
+- Each level awards 100 XP once. Completion and XP are stored in the browser's localStorage; there are no accounts or server-side progress records.
 
 ## Learning and implementation limitations
 
@@ -236,7 +236,7 @@ The service listens on the platform-provided `PORT` environment variable (defaul
 
 ## Dashboard visual refresh
 
-The latest dashboard refresh keeps the existing ten-level learning flow and adds an integrated learning dashboard near the top of the page, an original Milo mascot image, a compact Milo learning companion, an AI Playground prompt-design simulation, progress and achievement cards, a final assessment/certificate area, and a consistent dark-only theme. Experiment results now include input-aware explanations showing what happened, why it happened and what the learner should understand. A detailed project/interview guide is available in `PROJECT_INTERVIEW_NOTES.md`. The layout is responsive for desktop, tablet and mobile widths.
+The latest dashboard refresh keeps the existing ten-level learning flow and adds an integrated learning dashboard near the top of the page, an original Milo mascot image, a compact Milo learning companion, an AI Playground prompt-design simulation, progress and achievement cards, a final assessment/certificate area, and a consistent dark-only theme. Experiment results now include input-aware explanations showing what happened, why it happened and what the learner should understand.  The layout is responsive for desktop, tablet and mobile widths.
 
 The Milo guide and Playground remain local educational demonstrations; they do not call a live LLM. Learning progress and certificate pass state are stored in the current browser using localStorage. The course certificate is an AI Evolution platform certificate, not an externally accredited qualification.
 
@@ -246,9 +246,9 @@ The Milo guide and Playground remain local educational demonstrations; they do n
 mvn clean spring-boot:run
 ```
 
-Then open `http://localhost:8080`. Configure `SARVAM_API_KEY` in the environment to enable Sarvam voice playback.
+Then open `http://localhost:8081`. Configure `SARVAM_API_KEY` in the environment to enable Sarvam voice playback.
 
 
 ## Experiment explanations and dark-only interface
 
-After running a learning activity, the application displays an explanation tied to the values or choices supplied by the learner. It separates the input, observed result, underlying rule/calculation and key takeaway. The interface is dark-only; the light-theme switch and light-theme styles have been removed. See `PROJECT_INTERVIEW_NOTES.md` for the architecture, each file's responsibility, API contracts and interview questions.
+After running a learning activity, the application displays an explanation tied to the values or choices supplied by the learner. It separates the input, observed result, underlying rule/calculation and key takeaway. The interface is dark-only; the light-theme switch and light-theme styles have been removed. 
