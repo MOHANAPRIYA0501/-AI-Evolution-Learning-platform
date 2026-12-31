@@ -1,4 +1,6 @@
 # AI Evolution
+**Live demo:** 
+https://ai-evolution-ulkq.onrender.com/
 
 An interactive learning platform that teaches AI through ten levels, from rule-based chatbots to AI agents. Learners try experiments, ask doubts to **Milo** (an AI cat companion), take a final assessment and get a certificate.
 
