@@ -145,3 +145,97 @@ main{padding:clamp(16px,3vw,38px);min-width:0}.welcome-dashboard{min-height:250p
 
 /* Input-aware experiment explanations */
 .experiment-explanation{margin-top:14px;padding:16px;border:1px solid #3a4a78;border-radius:14px;background:linear-gradient(135deg,#141f3c,#171a36);box-shadow:0 10px 28px #0002}.experiment-explanation h4{margin:0 0 12px;color:#9fe7ff;font-size:15px}.experiment-explanation article{padding:10px 12px;margin:8px 0;border-left:3px solid #8b6bff;border-radius:7px;background:#0d1730}.experiment-explanation article b{color:#d9ceff;font-size:12px;letter-spacing:.03em}.experiment-explanation article p{margin:4px 0 0;color:#c1cdec;font-size:13px;line-height:1.65}.hub-card,.panel,.builder,.lesson-card,.inspector,.chat-box{color:var(--text)}
+
+/* Assessment and certificate pages */
+.single-page .page-center{max-width:760px;margin:0 auto;padding:32px 18px;min-height:100vh;display:flex;flex-direction:column;justify-content:center;text-align:center}
+.page-center h1{font-size:28px;margin:18px 0}
+.page-center>small{color:var(--muted);margin-top:18px}
+.page-back{align-self:flex-start;color:var(--cyan);text-decoration:none}
+.page-center #examArea{text-align:left;font-size:16px}
+.page-center #examArea h4,.page-center #examArea>p{text-align:center}
+.page-center fieldset{border:1px solid var(--line);border-radius:12px;background:var(--card);margin:0 0 14px;padding:14px}
+.page-center legend{font-weight:700;padding:0 6px}
+.page-center .exam-option{cursor:pointer}
+.page-center form .primary-btn{display:block;margin:6px auto}
+.page-btn{display:block;width:max-content;margin:12px auto;text-decoration:none}
+.page-center #certificateArea>.primary-btn{margin:0 auto 10px;display:block}
+.page-center #certificateArea>small{display:block;color:var(--muted)}
+@media print{.page-back,.page-center h1,.page-center>small{display:none}.single-page .page-center{display:block;min-height:0;padding:0}}
+
+/* Level 1 (Rule-Based AI): larger guide text */
+.beginner-guide.level-one .guide-badge{font-size:11px}
+.beginner-guide.level-one .guide-heading h2{font-size:23px}
+.beginner-guide.level-one .guide-heading p{font-size:15px}
+.beginner-guide.level-one .guide-columns h3{font-size:16px}
+.beginner-guide.level-one .guide-columns p,.beginner-guide.level-one .guide-columns li,.beginner-guide.level-one .guide-reminder{font-size:14px}
+@media(max-width:560px){.beginner-guide.level-one .guide-heading h2{font-size:20px}}
+.single-page,.page-center,.page-center .certificate,.page-center .cert-name-input{min-width:0;max-width:100%;overflow-wrap:anywhere}
+.single-page .page-center{width:min(760px,100%)}
+
+/* Dashboard and playground pages */
+.page-links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:20px 0}
+.page-links a{text-decoration:none}
+.single-page .page-center.dashboard-page{width:min(1100px,100%)}
+.page-center .evolution-hub,.page-center .hub-card{text-align:left}
+.page-center.dashboard-page .hub-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.page-center .hub-card label{display:block;margin:10px 0 5px}
+.page-center .hub-card input,.page-center .hub-card select{width:100%}
+.page-center .milo-input input{flex:1}
+.page-center .playground-output{max-height:none}
+@media(max-width:850px){.page-center.dashboard-page .hub-grid{grid-template-columns:1fr}}
+
+/* Explanations: black and white, larger text */
+.cat-tutor,.beginner-guide,.beginner-guide .guide-columns article{background:#fff;border:1px solid #000;box-shadow:none}
+.beginner-guide .guide-badge{background:#000;color:#fff}
+.beginner-guide.level-one .guide-heading h2,.beginner-guide .guide-columns h3,.cat-tutor .cat-title,.cat-tutor .cat-title span{color:#000}
+.beginner-guide.level-one .guide-heading p,.beginner-guide.level-one .guide-columns p,.beginner-guide.level-one .guide-columns li,.cat-tutor .cat-copy p,.cat-tutor .cat-copy p[lang="ta"],.cat-tutor .cat-voice-status{color:#000}
+.beginner-guide .guide-columns .tanglish{border:0;padding-top:0}
+.beginner-guide.level-one .guide-reminder{background:#fff;color:#000;border:1px solid #000;border-left-width:5px}
+.cat-tutor .cat-explain-btn,.cat-tutor .cat-stop-btn{background:#000;border:1px solid #000;color:#fff;box-shadow:none}
+.cat-tutor .cat-title{font-size:20px}
+.cat-tutor .cat-title span,.cat-tutor .cat-voice-status{font-size:14px}
+.cat-tutor .cat-copy p,.cat-tutor .cat-copy p[lang="ta"]{font-size:18px;line-height:1.8}
+.beginner-guide.level-one .guide-badge{font-size:13px}
+.beginner-guide.level-one .guide-heading h2{font-size:27px}
+.beginner-guide.level-one .guide-columns h3{font-size:20px}
+.beginner-guide.level-one .guide-heading p,.beginner-guide.level-one .guide-columns p,.beginner-guide.level-one .guide-columns li,.beginner-guide.level-one .guide-reminder{font-size:18px;line-height:1.8}
+@media(max-width:560px){.cat-tutor .cat-copy p,.cat-tutor .cat-copy p[lang="ta"],.beginner-guide.level-one .guide-columns p,.beginner-guide.level-one .guide-columns li{font-size:16px}.beginner-guide.level-one .guide-heading h2{font-size:22px}}
+
+/* Milo chat: room for longer answers */
+.page-center .milo-chat{max-height:320px;font-size:14px}
+
+/* Explanations: black background, white text */
+.cat-tutor,.beginner-guide,.beginner-guide .guide-columns article{background:#000;border:1px solid #fff}
+.beginner-guide .guide-badge{background:#fff;color:#000}
+.beginner-guide.level-one .guide-heading h2,.beginner-guide .guide-columns h3,.cat-tutor .cat-title,.cat-tutor .cat-title span{color:#fff}
+.beginner-guide.level-one .guide-heading p,.beginner-guide.level-one .guide-columns p,.beginner-guide.level-one .guide-columns li,.cat-tutor .cat-copy p,.cat-tutor .cat-copy p[lang="ta"],.cat-tutor .cat-voice-status{color:#fff}
+.beginner-guide.level-one .guide-reminder{background:#000;color:#fff;border-color:#fff}
+.cat-tutor .cat-explain-btn,.cat-tutor .cat-stop-btn{background:#fff;border-color:#fff;color:#000}
+
+/* Progress count, next step and dashboard on the main page */
+.done-pill{background:#123a2e;border:1px solid #2f8f6f;color:#8ff0c8;border-radius:999px;padding:7px 12px;font-size:12px;font-weight:800;white-space:nowrap}
+.next-actions{display:flex;gap:10px;flex-wrap:wrap}
+#evolutionHub .hub-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+#evolutionHub #hubProgressText{font-size:18px}
+#evolutionHub .hub-card p,#evolutionHub .achievement-list,#evolutionHub .cert-requirements{font-size:14px}
+@media(max-width:700px){#evolutionHub .hub-grid{grid-template-columns:1fr}}
+
+/* Floating Milo companion */
+.milo-buddy{position:fixed;right:16px;bottom:16px;z-index:30;display:flex;align-items:flex-end;gap:8px;text-decoration:none}
+.milo-buddy span{max-width:230px;background:#000;color:#fff;border:2px solid #bf00ff;border-radius:14px 14px 2px 14px;padding:10px 12px;font-size:13px;line-height:1.5;box-shadow:0 0 16px #bf00ff77}
+.milo-buddy img{width:78px;height:78px;object-fit:contain;border-radius:50%;background:#000;border:2px solid #bf00ff;box-shadow:0 0 18px #bf00ffaa}
+footer{padding-bottom:120px}
+@media(max-width:560px){.milo-buddy span{max-width:160px;font-size:11px}.milo-buddy img{width:60px;height:60px}}
+@media print{.milo-buddy{display:none}}
+
+/* Milo companion page: black and electric purple */
+body.milo-page{background:#000;color:#fff}
+.milo-page .page-back{color:#d26bff}
+.milo-page .milo-face{width:150px;height:150px;object-fit:contain;margin:14px auto 0;border-radius:50%;border:3px solid #bf00ff;box-shadow:0 0 30px #bf00ff}
+.milo-page h1{color:#fff;text-shadow:0 0 14px #bf00ff}
+.milo-page #miloIntro{font-size:18px;color:#e9c2ff}
+.single-page.milo-page .milo-chat{background:#000;border:2px solid #bf00ff;box-shadow:0 0 18px #bf00ff66;color:#fff;font-size:17px;line-height:1.7;text-align:left;min-height:220px;max-height:50vh}
+.milo-page .milo-chat b{color:#d26bff}
+.milo-page .milo-input{display:flex;gap:8px}
+.milo-page .milo-input input{flex:1;min-width:0;background:#000;color:#fff;border:2px solid #bf00ff;border-radius:10px;padding:12px;font-size:16px}
+.milo-page .primary-btn{background:#bf00ff;color:#fff}
